@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>TEJASWI NGO</title>
+
+  <!-- ✅ Add these below -->
+  <meta name="title" content="TEJASWI NGO - Serving Dharmanagar Community" />
+  <meta name="description" content="Official website of TEJASWI NGO – empowering youth, uplifting communities, and transforming lives through education and service." />
+  <meta name="keywords" content="TEJASWI NGO, Dharmanagar, Tripura NGO, youth empowerment, social service, child development, volunteer NGO India">
+  <meta name="author" contentw="TEJASWI NGO">
+  <meta property="og:title" content="TEJASWI NGO" />
+  <meta property="og:description" content="Empowering lives in Dharmanagar through education, outreach and service." />
+  <meta property="og:url" content="https://tejaswingo.infinityfreeapp.com/" />
+  <meta property="og:type" content="website" />
+  <meta name="robots" content="index, follow" />
+
+  <link rel="stylesheet" href="styles.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+  <!-- ✅ Hamburger Navbar -->
+  <nav class="navbar" role="navigation" aria-label="main navigation">
+    <div class="navbar-logo">TEJASWI NGO</div>
+    <div class="navbar-toggle" id="mobile-menu">&#9776;</div>
+    <ul class="navbar-links" id="navbar-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="gallery.php">Gallery</a></li>
+      <li><a href="donate.html">Donate</a></li>
+      <li><a href="index.html#volunteer">Volunteer</a></li>
+      <li><a href="login.php">Admin</a></li>
+    </ul>
+  </nav>
+
+  <!-- ✅ Hero Section -->
+  <section class="hero">
+    <div class="logo-center">
+      <img src="images/logo.jpg" alt="Tejaswi NGO Logo" style="width:120px; border-radius: 50%; animation: spin 10s linear infinite;">
+    </div>
+    <h1>Welcome to <strong>TEJASWI NGO</strong></h1>
+    <p style="max-width: 600px; margin: auto;">Empowering youth, uplifting communities, and transforming lives through education, social service, and outreach.</p>
+    <img src="images/dc_award.jpg" alt="Award from Deputy CM" class="award-img">
+    <p><strong>Bharat Yuva Shakti Samman 2025</strong><br>For Child Development — Received from Hon'ble Deputy CM of Odisha, Smt. Pravati Parida<br><em>Left: Mr. Prasanta Das (President)</em></p>
+  </section>
+
+  <!-- ✅ Highlights Section -->
+  <section class="highlights">
+    <div class="highlight">
+      <img src="images/mla_meet.jpg" alt="Meeting with MLA">
+      <p>Meeting with Hon’ble MLA of Dharmanagar – Youth & Community Outreach</p>
+    </div>
+    <div class="highlight">
+      <img src="images/conclave.jpg" alt="Youth Conclave">
+      <p>Participation in International Youth Conclave – Tourism Development</p>
+    </div>
+    <div class="highlight">
+      <img src="images/volunteers.jpg" alt="NGO Volunteers">
+      <p>Tejaswi NGO Volunteers during Outreach Campaign – Dharmanagar</p>
+    </div>
+  </section>
+
+  <!-- ✅ About Section -->
+  <section class="about">
+    <h2>About Us</h2>
+    <p>Founded with a vision to uplift and empower the underprivileged, TEJASWI NGO is a government-certified organization based in Dharmanagar, Tripura. We are dedicated to child development, youth empowerment, women’s welfare, and rural awareness through education, outreach, and collaboration with national programs.</p>
+    <p>From working hand-in-hand with government officials to participating in national and international youth forums, our journey reflects the power of unity and service. With a growing network of volunteers and community leaders, TEJASWI NGO continues to create meaningful impact — one step, one smile at a time.</p>
+    <blockquote>
+      <p><strong>“Life for people, life for life.”</strong> This guiding principle shapes our path forward — a path that flows like a river, steady and full of purpose...</p>
+      <footer>– Mr. Prasanta Das, President</footer>
+    </blockquote>
+  </section>
+
+  <!-- ✅ Volunteer Section -->
+  <section class="volunteer" id="volunteer">
+    <h2>Become a Volunteer</h2>
+    <p>Want to help us make a difference? Register as a volunteer through our official form.</p>
+    <a href="https://forms.gle/kmfEumSddJRscRGk7" target="_blank" class="button">Volunteer Registration Form</a>
+  </section>
+
+  <!-- ✅ Donation Section -->
+  <section class="donation" id="donate" style="text-align: center; padding: 40px 20px;">
+    <h2>Support Us by Donating</h2>
+    <p>Your contributions help us create real change. Click below to visit our donation page.</p>
+    <a href="donate.html" class="button">Go to Donation Page</a>
+  </section>
+
+  <!-- ✅ Footer -->
+  <footer>
+    <p>&copy; 2025 TEJASWI NGO. All rights reserved.</p>
+  </footer>
+
+  <!-- ✅ Hamburger JS -->
+  <script>
+    const toggleBtn = document.getElementById('mobile-menu');
+    const navLinks = document.getElementById('navbar-links');
+    toggleBtn.addEventListener('click', () => {
+      navLinks.classList.toggle('active');
+    });
+  </script>
+
+</body>
+</html>

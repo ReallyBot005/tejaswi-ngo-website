@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Donate - TEJASWI NGO</title>
+  <link rel="stylesheet" href="styles.css" />
+  <style>
+    body {
+      font-family: 'Poppins', sans-serif;
+      margin: 0;
+      padding: 0;
+      background: #eef6ff;
+    }
+
+    .donation-container {
+      max-width: 700px;
+      margin: 50px auto;
+      padding: 30px;
+      background: white;
+      border-radius: 10px;
+      box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+    }
+
+    h2 {
+      text-align: center;
+      color: #005a87;
+    }
+
+    form {
+      display: flex;
+      flex-direction: column;
+    }
+
+    label {
+      margin-top: 15px;
+      font-weight: 500;
+    }
+
+    input, textarea {
+      padding: 10px;
+      margin-top: 5px;
+      border-radius: 5px;
+      border: 1px solid #ccc;
+    }
+
+    button {
+      margin-top: 20px;
+      padding: 12px;
+      background: #005a87;
+      color: white;
+      border: none;
+      border-radius: 6px;
+      font-size: 16px;
+      cursor: pointer;
+    }
+
+    .bank-details {
+      background: #f4faff;
+      border: 1px solid #cce4f7;
+      padding: 20px;
+      border-radius: 10px;
+      margin-top: 30px;
+      font-size: 15px;
+      line-height: 1.6;
+    }
+
+    .back-btn {
+      text-align: center;
+      margin-top: 30px;
+    }
+
+    .back-btn a {
+      text-decoration: none;
+      color: #005a87;
+    }
+  </style>
+</head>
+<body>
+  <div class="donation-container">
+    <h2>Support TEJASWI NGO</h2>
+    <form action="send-donation.php" method="POST">
+      <label for="name">Your Full Name:</label><br><br>
+      <input type="text" name="name" required><br><br>
+
+      <label for="email">Email Address (optional):</label><br><br>
+      <input type="email" name="email">
+
+      <label for="amount">Donation Amount (in ₹):</label><br><br>
+      <input type="number" name="amount" required><br><br>
+
+      <label for="transaction">Transaction ID / UTR Number:</label><br><br>
+      <input type="text" name="transaction" required><br><br>
+
+      <label for="message">Message (optional):</label><br><br>
+      <textarea name="message" rows="4" placeholder="Leave us a note..."></textarea>
+
+      <button type="submit">Submit Donation Info</button>
+    </form>
+
+    <div class="bank-details">
+      <h3>NGO Bank Details:</h3>
+      <p><strong>Account Name:</strong> TEJASWI</p>
+      <p><strong>Account No:</strong> 44131037229</p>
+      <p><strong>IFSC Code:</strong> SBIN0015806</p>
+      <p><strong>Branch:</strong> Dharmanagar Bazar Thana Road (Code: 15806)</p>
+      <p><strong>Account Type:</strong> Regular Savings Bank Account</p>
+      <p><strong>Email for issues:</strong> tejaswingo1@gmail.com</p>
+    </div>
+
+    <div class="back-btn">
+      <a href="index.html">← Back to Home</a>
+    </div>
+  </div>
+</body>
+</html>
